@@ -1,0 +1,175 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "y5XwJHiJOj7N",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "240e7bb7-9a6b-4d57-f278-929eab588de6"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Edad de Juan  9\n",
+            "Edad de Alberto  6.0\n",
+            "Edad de Ana  12.0\n",
+            "Edad de Mama  27.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "#Ejercicio Numero 4\n",
+        "edadjuan = 9\n",
+        "edadalber = (2/3) * edadjuan\n",
+        "edadana = (4/3)* edadjuan\n",
+        "edadmama = edadjuan+edadalber+edadana\n",
+        "print (\"Edad de Juan \", edadjuan)\n",
+        "print (\"Edad de Alberto \", edadalber)\n",
+        "print (\"Edad de Ana \", edadana)\n",
+        "print (\"Edad de Mama \", edadmama)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Ejercicio Numero 5\n",
+        "suma = 0\n",
+        "x = 20\n",
+        "suma = suma + x\n",
+        "y = 40\n",
+        "x = x + y ** 2\n",
+        "suma = suma + x/y\n",
+        "print(\"EL VALOR DE LA SUMA ES\", suma)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RlX7BuqgKNuh",
+        "outputId": "c714cd68-cfd4-4f0a-af1e-c6b4e802ec22"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "EL VALOR DE LA SUMA ES 60.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Ejercicio area y longitud#\n",
+        "radio = float(input(\"Ingrese el radio del circulo: \"))\n",
+        "pi = 3.1416\n",
+        "area = pi * radio ** 2\n",
+        "longitud = 2 * pi * radio\n",
+        "print(\"El area del circulo es: \", area)\n",
+        "print(\"La longitud del circulo es: \", longitud)\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "jTHoGEeIRQbD",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "155eedc0-91e9-4431-a4cf-38cda85789c8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Ingrese el radio del circulo: 88\n",
+            "El area del circulo es:  24328.5504\n",
+            "La longitud del circulo es:  552.9216\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Ejercicio 14#\n",
+        "x = float ( input(\"Ingrese un valor\"))\n",
+        "Cuadrado = x**2\n",
+        "Cubo = x**3\n",
+        "print (\"El cuadrado de un numero es:\", Cuadrado)\n",
+        "print (\"EL Cubo de un numero es\",Cubo)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "f9L7bBzzrDrN",
+        "outputId": "886f24e8-5988-48a2-ac4c-1435d4f425ee"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Ingrese un valor38\n",
+            "El cuadrado de un numero es: 1444.0\n",
+            "EL Cubo de un numero es 54872.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Ejercicio Area y longitud de una circunferencia#\n",
+        "Area = float (input(\"Ingrese un valor\"))\n",
+        "pi = 3.1416\n",
+        "Longitud = 2 * pi * Area\n",
+        "print (\"La Longitud de una circunferencia es\",Longitud)\n",
+        "print (\"El Area de una circunferencia es\",Area)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "2xz5exvrckxe",
+        "outputId": "0fd37daf-09bd-40aa-e7e7-ac4e5f465959"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Ingrese un valor19\n",
+            "La Longitud de una circunferencia es 119.3808\n",
+            "El Area de una circunferencia es 19.0\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
